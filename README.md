@@ -29,7 +29,7 @@ I am a physicist specialising in photonics, optical spectroscopy, and scientific
 My active research repositories with the University of Oviedo are currently **private** to protect laboratory datasets, unpublished manuscripts, and internal infrastructure. I am preparing clean, public **synthetic-data editions** with automated CI test suites:
 
 - `spectral-platform-demo` *(in preparation)* — Sanitised spectral ingestion, Flask/DuckDB web service, Docker packaging, and `pytest` suite with synthetic spectra.
-- `scgd-hardware-control-sim` *(in preparation)* — Hardware-abstracted Python control logic, pump–valve interlocks, sequence recovery, and `unittest` simulation suite.
+- [`scgd-hardware-control-sim`](https://github.com/ruizaitor/scgd-hardware-control-sim) — Hardware-abstracted Python control logic, pump–valve interlocks, sequence recovery, and `unittest` simulation suite.
 
 ---
 
