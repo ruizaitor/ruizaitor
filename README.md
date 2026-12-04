@@ -29,7 +29,7 @@ I am a physicist specialising in photonics, optical spectroscopy, and scientific
 My active research repositories with the University of Oviedo are currently **private** to protect laboratory datasets, unpublished manuscripts, and internal infrastructure. I am preparing clean, public **synthetic-data editions** with automated CI test suites:
 
 - `spectral-platform-demo` *(in preparation)* — Sanitised spectral ingestion, Flask/DuckDB web service, Docker packaging, and `pytest` suite with synthetic spectra.
-- [`scgd-hardware-control-sim`](https://github.com/ruizaitor/scgd-hardware-control-sim) ([**Live Web Portal Demo**](https://ruizaitor.github.io/scgd-hardware-control-sim/)) — Hardware-abstracted Python control logic, pump–valve interlocks, sequence recovery, 6-view Flask web portal, Docker/Bash deployment, and `unittest` simulation suite.
+- [`scgd-hardware-control-sim`](https://github.com/ruizaitor/scgd-hardware-control-sim) ([**Official Live Web Portal (QC Trials)**](https://lab-portal-474692018619.europe-west1.run.app/)) — Hardware-free Tkinter instrument-control UI demo mirroring the real SCGD-OES desktop application (Manual, Sample Test, Schedule Testing, Settings), paired with simulated hardware drivers, local BigQuery/Firestore upload & verification simulation, sequence recovery workflows, and `unittest`/Xvfb CI.
 
 ---
 
